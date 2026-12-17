@@ -1,0 +1,9 @@
+﻿.env
+.env.*
+!.env.example
+node_modules/
+uploads/
+src/uploads/
+.user.ini
+server.zip
+*.log
